@@ -1,0 +1,20 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #f4f6fa; color: #172033; }
+.app { display: flex; min-height: 100vh; }
+.sidebar { width: 245px; background: #10213b; color: white; padding: 28px 18px; }
+.brand h2 { margin: 0; letter-spacing: 1px; }
+.brand span { font-size: 10px; color: #a8bedc; }
+nav { display: grid; gap: 12px; margin-top: 45px; }
+nav a { display: flex; align-items: center; gap: 12px; padding: 12px; color: #c6d2e2; text-decoration: none; border-radius: 8px; }
+nav a.active { background: #24466f; color: white; }
+.main { flex: 1; padding: 35px; min-width: 0; }
+header { display: flex; justify-content: space-between; align-items: center; }
+header h1 { margin: 0; }
+header p { color: #718096; }
+.status { padding: 14px; background: white; border-radius: 8px; }
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin: 24px 0; }
+.stats article { background: white; padding: 22px; border-radius: 10px; }
+.stats article span { color: #718096; }
+.panel { background: white; padding: 25px; border-radius: 10px; }
+.customer { display: flex; justify-content: space-between; border-bottom: 1px solid #eee; padding: 12px 0; }
+footer { margin-top: 30px; color: #718096; font-size: 12px; }
